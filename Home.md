@@ -112,7 +112,7 @@ does it also provide the same information another way? ![Accessibility](https://
 ✓ [Required Properties](Required-Properties) — Does the component avoid requiring properties to
 be set unless absolutely necessary?
 
-✓ [Exposed Methods](Exposed-Methods) — Can you programmatically trigger all of the component’s key functionality through events, rather than relying on user interaction?
+✓ [Exposed Methods](Exposed-Methods) — Can you programmatically trigger all of the component’s key functionality through methods, rather than relying on user interaction?
 
 ✓ [Exposed Events](Exposed-Events) — Does the component raise events for all key points in its use?
 
