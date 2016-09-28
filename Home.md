@@ -44,7 +44,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [Content Distribution](Content-Distribution) — Can you place a `<slot>` element inside a component instance and have the component treat the distributed content as if it were directly inside the component?
 
-✓ [Content Changes](Content-Changes) — Will the component respond to runtime changes in its content (including reprojected content)?
+✓ [Content Changes](Content-Changes) — Will the component respond to runtime changes in its content (including distributed content)?
 
 ✓ [Child Independence](Child-Independence) — Can you use the component with a wide range of child element types?
 
