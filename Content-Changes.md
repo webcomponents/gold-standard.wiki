@@ -19,7 +19,7 @@ Polymer({
 
 That processing should apply not only to initial component content, but to content added or changed at run-time as well. Even if you envision your component's users typically defining content up front in static HTML, it's highly likely that someone will want to manipulate the component's content dynamically.
 
-Moreover, changes need in [reprojected content](Content Reprojection) should also trigger such processing.
+Moreover, changes need in [distributed content](Content Distribution) should also trigger such processing.
 
 **Issue:** Observing content changes actually quite complex to do. The stock response here is, "Have the component wire up a MutationObserver to the host, and watch for changes in its own content." However, that approach fails to account for changes in reprojected content. Ideally, a new component lifecycle method or other means will be created to meet this need.
 
