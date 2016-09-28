@@ -4,7 +4,7 @@
 
 *Can you place a `<slot>` element inside a component instance and have the component treat the distributed content as if it were directly inside the component?*
 
-Your component can find many more applications if the component itself can be incorporated into other components. This raises the prospect that your component will need to deal with *distributed* content. That term refers to DOM elements which may have been assigned to one component's `<slot>` element, and then further assigned a second (or third, etc.) time to another `<slot>` element.
+Your component can find many more applications if the component itself can be incorporated into other components. This raises the prospect that your component will need to deal with *distributed* content. That term refers to DOM elements which may have been assigned to one component's `<slot>` element, and then further assigned a second (or third, etc.) time to another `<slot>` element, until they reach the final position in which they will appear.
 
 # Example
 
@@ -62,13 +62,13 @@ Now they use it so:
 </body>
 ```
 
-If you get the `count` value of this outer component, the answer is unexpected: it's always 1. That's because, in this situation, your count-children component always contains a single element: the `<slot>` element inside the `<count-children>` instance.
+If you get the `count` value of this outer component, the answer is unexpected: it's always 1. That's because, in this situation, your `wrapped-count-children` component always contains a single element: the `<slot>` element inside the `<count-children>` instance.
 
-To `<count-children>`, the value of its `children` property is an element list containing just the `<slot>` element. So the answer of 1 here is technically correct, but probably not expected. Rather, the intention here was probably to have `<count-children>` look inside the `<slot>` element and count what it finds there. And if *that* content contains a `<slot>` element, counting should probably continue going deeper.
+To `count-children`, the value of its `children` property is an element list containing just the `<slot>` element. So the answer of 1 here is technically correct, but probably not expected. Rather, the intention here was probably to have `count-children` look inside the `<slot>` element and count what it finds there. And if any nodes assigned there are themselves `<slot>` elements, the count should recursively include nodes assigned to those slots.
 
 # Flattening content
 
-What's really wanted is a way to flatten all the slots to obtain the complete set of children the user sees. This can be done via the `slot` element's `assignedNodes` function, which supports an optional `flatten` parameter.
+What's really wanted is a way to flatten all slots to obtain the complete set of children the user sees. This can be done via the `slot` element's `assignedNodes` function, which supports an optional `flatten` parameter.
 
 The template for `count-children` can stay the same:
 
@@ -78,7 +78,7 @@ The template for `count-children` can stay the same:
 </template>
 ```
 
-but to work as expected, it asks the `slot` how many nodes have been assigned to it:
+but to work as expected, the component definition asks the `slot` how many nodes have been assigned to it:
 
 ```
 class CountChildren extends HTMLElement {
@@ -89,3 +89,17 @@ class CountChildren extends HTMLElement {
   }
 })
 ```
+
+With this, let's look again at the sample use shown earlier:
+
+```
+<body>
+  <wrapped-count-children>
+    <div>Child one</div>
+    <div>Child two</div>
+    <div>Child three</div>
+  </wrapped-count-children>
+</body>
+```
+
+The three `<div>` elements inside the `<wrapped-count-children>` instance will be assigned to that component's `slot`. Because that slot is sitting inside an instance of `<count-children>`, the three `<div>` elements will be assigned to the slot inside _that_ element. When `count-children` is asked for its count, it will flatten the assigned nodes, and determine that there are 3 elements inside, as expected.
