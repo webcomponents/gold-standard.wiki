@@ -1,8 +1,8 @@
 [Checklist](Home) &raquo; [Content](Home#Content)
 
-# ✓ Content Reprojection
+# ✓ Content Distribution
 
-*Can you place a `<content>` element inside a component instance and have the component treat the reprojected content as if it were directly inside the component?*
+*Can you place a `<slot>` element inside a component instance and have the component treat the distributed content as if it were directly inside the component?*
 
 Your component can find many more applications if the component itself can be incorporated into other components. This raises the prospect that your component will need to deal with *reprojected content*. That term refers to DOM elements which have been picked up by one component's `<content>` element, and then picked up a second (or third, etc.) time by another `<content>` element.
 
