@@ -62,7 +62,7 @@ class CountingElement extends HTMLElement {
 
 # Monitoring content changes with a mixin
 
-The Basic Web Components project also includes a [DistributedChildrenAsContent](https://github.com/basic-web-components/basic-web-components/blob/master/packages/basic-component-mixins/docs/DistributedChildrenAsContent.md) mixin that simplifies listening to content changes. The mixin defines a `content` property that returns the element's current distributed children. The mixin also invokes a `contentChanged` method when the element is instantiated, and whenever its children change.
+The Basic Web Components project provides a [DistributedChildrenAsContent](https://github.com/basic-web-components/basic-web-components/blob/master/packages/basic-component-mixins/docs/DistributedChildrenAsContent.md) mixin that simplifies listening to content changes. The mixin defines a `content` property that returns the element's current distributed children. The mixin also invokes a `contentChanged` method when the element is instantiated, and whenever its children change.
 
 Using the mixin simplifies the above example to:
 
