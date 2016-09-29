@@ -21,8 +21,8 @@ class CountingElement extends HTMLElement {
   }
 
   connectedCallback() {
-    /* Count the component's children */
-    /* Not good enough! Only runs when first attached. */
+    // Count the component's children
+    // Not good enough! Only runs when first attached.
     this.count = this.children.length;
   }
 
@@ -77,8 +77,8 @@ class CountingElement extends base {
   }
 
   contentChanged() {
-    /* Count the component's children, both initially and when changed. */
-    this.count = this.distributedChildren.length;
+    // Count the component's children, both initially and when changed.
+    this.count = this.content.length;
   }
 
 }
