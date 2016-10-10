@@ -22,11 +22,11 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [Host Independence](Host-Independence) — Can you use the component inside a wide range of host element types?
 
-✓ [Declared Semantics](Declared-Semantics) — Does the component expose its semantics by wrapping/extending a native element, or using ARIA roles, states, and properties? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Declared Semantics](Declared-Semantics) — Does the component expose its semantics by wrapping/extending a native element, or using ARIA roles, states, and properties? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
-✓ [Meaningful Structure](Meaningful-Structure) — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Meaningful Structure](Meaningful-Structure) — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
-✓ [Labels](Labels) — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Labels](Labels) — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
 ✓ [Local Effects](Local-Effects) — Does the component limit its effects to itself (or a designated target element)?
 
@@ -56,12 +56,12 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="Interaction"></a>Interaction
 
-✓ [Focusable](Focusable) — If the component is interactive, can you navigate to/through it with Tab and Shift+Tab? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Focusable](Focusable) — If the component is interactive, can you navigate to/through it with Tab and Shift+Tab? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
-✓ [Keyboard Support](Keyboard-Support) — Can you use the basic aspects of component exclusively with the keyboard? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Keyboard Support](Keyboard-Support) — Can you use the basic aspects of component exclusively with the keyboard? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
 ✓ [Redundant Sound](Redundant-Sound) — If the component uses sound to communicate information,
-does it also provide the same information another way? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+does it also provide the same information another way? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
 
 
@@ -77,17 +77,17 @@ does it also provide the same information another way? ![Accessibility](https://
 
 ✓ [Default Colors](Default-Colors) — By default, does the component make use of the inherited forecolor and backcolor?
 
-✓ [Focus Visible](Focus-Visible) — Can you easily see when the component has focus? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Focus Visible](Focus-Visible) — Can you easily see when the component has focus? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
-✓ [Redundant Color](Redundant-Color) — If the component uses color to communicate information, does it also provide the same information another way? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Redundant Color](Redundant-Color) — If the component uses color to communicate information, does it also provide the same information another way? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
 ✓ [Size to Content](Size-to-Content) — Does the component automatically size itself to contain its content by default?
 
 ✓ [Stretch to Fit](Stretch-to-Fit) — If you stretch the component (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
 
-✓ [Sufficient Contrast](Sufficient-Contrast) — Are labels, icons, etc. perceivable and usable by low vision users? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Sufficient Contrast](Sufficient-Contrast) — Are labels, icons, etc. perceivable and usable by low vision users? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
-✓ [High Contrast](High-Contrast) — Is the component perceivable and usable when High Contrast Mode is enabled? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [High Contrast](High-Contrast) — Is the component perceivable and usable when High Contrast Mode is enabled? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
 ✓ [Automatic Positioning](Automatic-Positioning) — Does the component automatically calculate positions for its elements?
 
@@ -95,7 +95,7 @@ does it also provide the same information another way? ![Accessibility](https://
 
 ✓ [Responsive](Responsive) — Does the component scale well to standard mobile, tablet, and desktop screen sizes?
 
-✓ [Magnification](Magnification) — Does the component render correctly when magnified? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Magnification](Magnification) — Does the component render correctly when magnified? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
 ✓ [Style Recalc](Style-Recalc) — Can you apply styles to a component instance even after it’s attached to the document?
 
