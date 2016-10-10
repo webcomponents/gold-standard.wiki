@@ -2,7 +2,7 @@
 
 # ✓ Plain Tag
 
-*Can you instantiate the component with just a plain tag (`<my-element>`) or a standard tag with an `is` attribute (`<input is="my-element">`)?*
+*Can you instantiate the component with just a plain tag (`<my-element>`)?*
 
 Using a standard tag with an `is` attribute will provide support for external libraries to bind to these elements, like **AngularJS**. Because libraries like **AngularJS** binds to native HTML tag and using it with a standard tag will provide bidirectional binding.
 
