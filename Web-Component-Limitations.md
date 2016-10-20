@@ -61,3 +61,5 @@ document.body.appendChild(listBox); // connectedCallback leaves role alone
 ```
 
 This avoids the second problem above, but is still subject to the first problem of potentially surprising behavior.
+
+For a deeper analysis of this problem, including proposals for possible long-term fixes in the platform, see [Gap Analysis: Accessibility](https://github.com/domenic/html-as-custom-elements/blob/master/docs/accessibility.md).
