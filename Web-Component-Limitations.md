@@ -27,18 +27,18 @@ class ListBox extends HTMLElement {
 }
 ```
 
-However, this is suboptimal, for two reasons.
-
-1. It's surprising that the element will magically gain an attribute when it's added to the document.
-2. The above code can easily overwrite attributes that were added to the element after it was constructed and before it was added to the document:
+However, this is suboptimal, for two reasons. First, it's surprising that the element will magically gain an attribute when it's added to the document:
 
 ```
-class ListBox extends HTMLElement {
-  connectedCallback() {
-    this.setAttribute('role', 'listbox');
-  }
-}
+let listBox = document.createElement('basic-list-box');
+let roleBeforeAdding = listBox.getAttribute('role'); // null
+document.appendChild(listBox);
+let roleAfterAdding = listBox.getAttribute('role'); // Now equals 'listbox'. Surprise!
+```
 
+Second, the above component definition could overwrite attributes that were added to the element after it was constructed and before it was added to the document:
+
+```
 let listBox = document.createElement('basic-list-box');
 listBox.setAttribute('role', 'tabs'); // Set custom role
 document.body.appendChild(listBox); // connectedCallback will overwrite role!
@@ -59,3 +59,5 @@ let listBox = document.createElement('basic-list-box');
 listBox.setAttribute('role', 'tabs'); // Set custom role
 document.body.appendChild(listBox); // connectedCallback leaves role alone
 ```
+
+This avoids the second problem above, but is still subject to the first problem of potentially surprising behavior.
