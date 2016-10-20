@@ -177,3 +177,8 @@ be set unless absolutely necessary?
 ## <a name="Accessibility"></a>Accessibility
 
 ![Universal Access icon](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png) The checklist items marked with the person icon are particularly important for universal accessibility. These items not only allow users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefit the general user population in a variety of common situations: where a keyboard is preferred, where it is difficult to read the display, where it is too loud to hear audio, etc.
+
+
+## Limitations
+
+Given the relatively new appearance of web components, there are a number of [Web Component Limitations](Web Component Limitations) that may prevent a component from acting as perfectly as a standard HTML element. One goal of the Gold Standard effort is to draw such limitations to the attention of browser vendors so that these might be addressed in future standards work.
