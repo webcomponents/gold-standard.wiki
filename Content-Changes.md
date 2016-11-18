@@ -16,7 +16,7 @@ class CountingElement extends HTMLElement {
 
   constructor() {
     super();
-    let root = this.attachShadow({ mode: 'open' });
+    const root = this.attachShadow({ mode: 'open' });
     root.innerHTML = `<slot></slot>`;
   }
 
@@ -42,8 +42,8 @@ class CountingElement extends HTMLElement {
 
   constructor() {
     super();
-    let root = this.attachShadow({ mode: 'open' });
-    let slot = document.createElement('slot');
+    const root = this.attachShadow({ mode: 'open' });
+    const slot = document.createElement('slot');
     root.appendChild(slot);
     slot.addEventListener('slotchange', event => this.countChildren());
   }
@@ -72,7 +72,7 @@ class CountingElement extends base {
 
   constructor() {
     super();
-    let root = this.attachShadow({ mode: 'open' });
+    const root = this.attachShadow({ mode: 'open' });
     root.innerHTML = `<slot></slot>`;
   }
 
