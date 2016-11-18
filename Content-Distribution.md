@@ -83,8 +83,8 @@ but to work as expected, the component definition asks the `slot` how many nodes
 ```
 class CountChildren extends HTMLElement {
   get count() {
-    let slot = this.shadowRoot.querySelector('slot');
-    let nodes = slot.assignedNodes({ flatten: true });
+    const slot = this.shadowRoot.querySelector('slot');
+    const nodes = slot.assignedNodes({ flatten: true });
     return nodes.length;
   }
 })
