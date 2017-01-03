@@ -29,9 +29,9 @@ Consider a `Counter` component which maintains a `count` property and offers a b
 
 # Pattern
 
-A natural place to raise property change events is in a property setter, as this colocates related code, and ensures the event will be raised consistently. However, a property setter on its own has no way of knowing whether the setter was invoked in response to internal or external activity.
+A natural place to raise property change events is in a property setter, as this colocates related code and ensures the event will be raised consistently. However, a property setter on its own has no way of knowing whether the setter was invoked in response to internal or external activity.
 
-A simple pattern for handling this is to have a component maintain an internal flag that indicates whether current component activity is being performed in response to internal activity, and should therefore raise property change events. In this pattern, the component sets an internal flag at the beginning of any UI event handler, timeout, Promise, or other form of asynchronous callback. At the end of the handler, the flag is cleared.
+A simple pattern for handling this is to have a component maintain an internal flag that indicates whether current component activity is being performed in response to internal activity, and should therefore raise property change events. In this pattern, the component sets the internal flag at the beginning of any UI event handler, timeout, Promise, or other form of asynchronous callback. At the end of the handler, the flag is cleared.
 
     const raiseChangeEvents = Symbol();
 
@@ -46,7 +46,7 @@ A simple pattern for handling this is to have a component maintain an internal f
       }
     }
 
-Elsewhere, the component's property setters can inspect this flag to detect whether the work it's doing is in response to internal activity, and should therefore raise a property change event.
+Elsewhere, the component's property setters can inspect this flag to detect whether it's doing work in response to internal activity, and should therefore raise a property change event.
 
     const countSymbol = Symbol('count');
 
@@ -62,4 +62,4 @@ Elsewhere, the component's property setters can inspect this flag to detect whet
       }
     }
 
-See http://jsbin.com/nopafu/edit?html,console,output.
+[Live demo](http://jsbin.com/nopafu/edit?html,console,output)
