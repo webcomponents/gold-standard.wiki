@@ -48,13 +48,17 @@ A simple pattern for handling this is to have a component maintain an internal f
 
 Elsewhere, the component's property setters can inspect this flag to detect whether the work it's doing is in response to internal activity, and should therefore raise a property change event.
 
+    const countSymbol = Symbol('count');
+
     get count() {
-      ...
+      return this[countSymbol];
     }
     set count(value) {
-      ...
-      if (this[raiseChangeEvents]) {
-        this.dispatchEvent(new CustomEvent('foo-changed'));
+      const previousValue = this[countSymbol];
+      this[countSymbol] = value;
+      if (this[raiseChangeEvents] && value !== previousValue) {
+        // Property actually changed, and did so in response to internal activity.
+        this.dispatchEvent(new CustomEvent('count-changed'));
       }
     }
 
