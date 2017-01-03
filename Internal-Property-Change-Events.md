@@ -37,7 +37,7 @@ A natural place to raise property change events is in a property setter, as this
 
 A simple pattern for handling this is to have a component maintain an internal flag that indicates whether current component activity is being performed in response to internal activity, and should therefore raise property change events. In this pattern, the component sets the internal flag at the beginning of any UI event handler, timeout, Promise, or other form of asynchronous callback. At the end of the handler, the flag is cleared.
 
-    const raiseChangeEvents = Symbol();
+    const raiseChangeEvents = Symbol('raiseChangeEvents');
 
     class Counter extends HTMLElement {
       constructor() {
