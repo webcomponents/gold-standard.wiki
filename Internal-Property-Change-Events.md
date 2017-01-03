@@ -21,24 +21,33 @@ In these situations, the component's host already knows a property is changing, 
 
 # Example
 
-Consider a component maintains a `count` property and offers a button that increments that count. Clicks on the button count as internal changes, so when the `count` property changes as a result of a click, the component should raise a `count-changed` event. However, directly setting the `count` property or `count` attribute should _not_ raise the `count-changed` event.
+Consider a `Counter` component which maintains a `count` property and offers a button that increments that count. Clicks on the button count as internal changes, so when the `count` property changes as a result of a click, the component should raise a `count-changed` event. However, directly setting the `count` property or `count` attribute should _not_ raise the `count-changed` event.
+
+    const counter = new Counter();
+    counter.count = 0; // External change to property; shouldn't raise change event.
+    counter.setAttribute('count', 0); // Ditto
 
 # Pattern
 
-A natural place to raise property change events is in a property setter, as this colocates related code. However, a property setter on its own has no way of knowing whether the setter was invoked in response to internal or external activity. A simple way to address this is to have a component maintain component state about whether current component activity is being performed in response to internal activity.
+A natural place to raise property change events is in a property setter, as this colocates related code, and ensures the event will be raised consistently. However, a property setter on its own has no way of knowing whether the setter was invoked in response to internal or external activity.
 
-1. A component sets an internal flag at the beginning of any UI event handler or other internal events the host can't know about. At the end of the handler, the flag is cleared.
-```
+A simple pattern for handling this is to have a component maintain an internal flag that indicates whether current component activity is being performed in response to internal activity, and should therefore raise property change events. In this pattern, the component sets an internal flag at the beginning of any UI event handler, timeout, Promise, or other form of asynchronous callback. At the end of the handler, the flag is cleared.
+
     const raiseChangeEvents = Symbol();
 
-    this.addEventListener('click', event => {
-      this[raiseChangeEvents] = true;
-      this.count++; // Change a property, or call routines that do.
-      this[raiseChangeEvents] = false;
-    });
-```
-2. Any property setter can check this flag to detect whether the work it's doing is in response to a UI/internal event, and should therefore raise a property change event.
-```
+    class Counter extends HTMLElement {
+      constructor() {
+        this.addEventListener('click', event => {
+          this[raiseChangeEvents] = true;
+          // Now we can change properties, or call methods that change properties.
+          this.count++;
+          this[raiseChangeEvents] = false;
+        });
+      }
+    }
+
+Elsewhere, the component's property setters can inspect this flag to detect whether the work it's doing is in response to internal activity, and should therefore raise a property change event.
+
     get count() {
       ...
     }
@@ -48,6 +57,5 @@ A natural place to raise property change events is in a property setter, as this
         this.dispatchEvent(new CustomEvent('foo-changed'));
       }
     }
-```
 
 See http://jsbin.com/nopafu/edit?html,console,output.
