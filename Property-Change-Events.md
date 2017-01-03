@@ -1,6 +1,6 @@
 [Checklist](Home) &raquo; [API](Home#API)
 
-# ✓ Internal Property Change Events
+# ✓ Property Change Events
 
 *Does the component raise property change events when — and only when — properties change in response to internal component activity?*
 
