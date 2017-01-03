@@ -33,7 +33,7 @@ This is standard DOM behavior. For comparison, a standard `input` element will r
 
 # Pattern
 
-A natural place to raise property change events is in a property setter, as this colocates related code and ensures the event will be raised consistently. However, a property setter on its own has no way of knowing whether the setter was invoked in response to internal or external activity.
+A natural place to raise property change events is in a property setter, as this colocates related code and ensures the event will be raised consistently, regardless of what kind of internal activity causes the property to change. However, a property setter on its own has no way of knowing whether the setter was invoked in response to internal or external activity.
 
 A simple pattern for handling this is to have a component maintain an internal flag that indicates whether current component activity is being performed in response to internal activity, and should therefore raise property change events. In this pattern, the component sets the internal flag at the beginning of any UI event handler, timeout, Promise, or other form of asynchronous callback. At the end of the handler, the flag is cleared.
 
