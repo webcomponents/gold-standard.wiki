@@ -23,7 +23,7 @@ In these situations, the component's host can already know that a property is ch
 
 # Example
 
-Consider a `Counter` component which maintains a `count` property and offers a button that increments that count. Clicks on the button count as internal changes, so when the `count` property changes as a result of a click, the component should raise a `count-changed` event. However, directly setting the `count` property or `count` attribute should _not_ raise the `count-changed` event.
+Consider a `Counter` component which maintains a `count` property and offers a button that increments that count. Clicks on the button count as internal changes, so when the `count` property changes as a result of a click, the component should raise a `count-changed` event. However, if the component's host directly sets the `count` property or `count` attribute, that should _not_ raise the `count-changed` event. The host initiated the change, so it doesn't need to be told about it.
 
     const counter = new Counter();
     counter.count = 0; // External change to property; shouldn't raise change event.
