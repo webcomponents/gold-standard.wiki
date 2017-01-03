@@ -4,20 +4,22 @@
 
 *Does the component raise property change events when — and only when — properties change in response to internal component activity?*
 
+# Background
+
 Your component may have properties that can be changed in response to activity that only your component can easily know about. For example:
 
-* Your component has a button or other interactive element that causes a property to change.
+* Your component has interactive element (e.g., a button) in its Shadow DOM subtree, and interactions with that element cause a property to change.
 * Your component sets a timeout that causes a property to change.
-* Your component initiates an asynchronous action that, when completed, will cause a property to change.
+* Your component initiates an asynchronous action (e.g., `fetch`, `XMLHttpRequest`) that, when completed, will cause a property to change.
 
-In these situations, your component should raise a property change event to let the component's host know the property has changed. The standard convention is that an internally-generated change to property called `fooBar` should raise an event called `foo-bar-changed`. That is, map the camel case property name to kebab case and add `-changed`.
+These situations all share the trait that the component knows about them, but the component host does not. Therefore, your component should raise property change events to let the component's host whenever any affected properties have changed. The standard convention is that an internally-generated change to property called `fooBar` should raise an event called `foo-bar-changed`. That is, map the camel case property name to kebab case and add `-changed`.
 
 However, your component should _not_ raise a property change events in response to _external_ actions:
 
-* The component's host directly sets a property from the outside, or sets an attribute that maps to a property.
-* The component's host invokes a method on the component that in turn changes a component property.
+* The component's host directly sets a property (or sets an attribute that maps to a property) on the component.
+* The component's host invokes a method on the component that in turn synchronously updates a component property.
 
-In these situations, the component's host already knows a property is changing, so raising property change events is unnecessary and could negatively affect performance.
+In these situations, the component's host can already know that a property is changing, so raising property change events is unnecessary and could negatively affect performance.
 
 # Example
 
@@ -26,6 +28,8 @@ Consider a `Counter` component which maintains a `count` property and offers a b
     const counter = new Counter();
     counter.count = 0; // External change to property; shouldn't raise change event.
     counter.setAttribute('count', 0); // Ditto
+
+This is standard DOM behavior. For comparison, a standard `input` element will raise the `change` event if the user directly changes the input value, but does _not_ raise the `change` event if the value is programmatically set by the element's host.
 
 # Pattern
 
