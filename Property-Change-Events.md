@@ -69,3 +69,5 @@ Elsewhere, the component's property setters can inspect this flag to detect whet
 [Live demo](http://jsbin.com/nopafu/edit?html,console,output)
 
 Note that property setter above only raises the event if the property is changing as a result of internal activity _and_ the property has actually changed. Locating such logic in the property setter ensures it will be executed consistently, even if that setter is being invoked by handlers for multiple events (e.g., both keyboard and touch/mouse events).
+
+This flag pattern works because event handlers, promises, and timeouts are not reentrant.
