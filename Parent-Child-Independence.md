@@ -18,6 +18,4 @@ To allow for the presence of [Auxiliary Elements](Auxiliary Elements), you can q
 
 The same principle applies when writing a component that you expect to only be used inside a particular type of a parent. Other users of your component may find applications for it inside other types of parent elements. Consider what the component should do if found inside a plain parent element such as a `<div>`. For comparison, even a `<li>` found outside its normal `<ul>` or `<ol>` context will still render as a list item.
 
-At a minimum, a component that finds itself inside an unexpected host type should avoid throwing exceptions. Keep in mind that components can be subclassed, so even a compatible host could have an unexpected tag. (See [Subclassable](Subclassable).)
-
-Rather than directly expecting a parent or child element to be of a particular class, consider using duck typing to see whether the parent/child supports the interface members you require.
+At a minimum, a component that finds itself inside an unexpected host type should avoid throwing exceptions. Keep in mind that components can be subclassed, so even a compatible host could have an unexpected tag. (See [Subclassable](Subclassable).) Rather than directly expecting a parent or child element to be of a particular class, consider using duck typing to see whether the parent/child supports the interface members you require.
