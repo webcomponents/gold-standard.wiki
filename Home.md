@@ -20,7 +20,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [Plain Tag](Plain-Tag) — Can you instantiate the component with just a plain tag (`<my-element>`)?
 
-✓ [Host Independence](Host-Independence) — Can you use the component inside a wide range of host element types?
+✓ [Parent/Child Independence](Parent/Child Independence) — Can you use the component inside any type of parent element, or with any type of child elements?
 
 ✓ [Declared Semantics](Declared-Semantics) — Does the component expose its semantics by wrapping/extending a native element, or using ARIA roles, states, and properties? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
