@@ -60,7 +60,7 @@ Elsewhere, the component's property setters can inspect this flag to detect whet
     set count(value) {
       const changed = value !== this[countSymbol];
       this[countSymbol] = value;
-      if (this[raiseChangeEvents] && changed) {
+      if (changed && this[raiseChangeEvents]) {
         // Property actually changed, and did so in response to internal activity.
         this.dispatchEvent(new CustomEvent('count-changed'));
       }
