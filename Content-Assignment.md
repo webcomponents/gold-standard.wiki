@@ -1,10 +1,10 @@
 [Checklist](Home) &raquo; [Content](Home#Content)
 
-# ✓ Content Distribution
+# ✓ Content Content Assignment
 
-*Can you place a `<slot>` element inside a component instance and have the component treat the distributed content as if it were directly inside the component?*
+*Can you place a `<slot>` element inside a component instance and have the component treat the assigned content as if it were directly inside the component?*
 
-Your component can find many more applications if the component itself can be incorporated into other components. This raises the prospect that your component will need to deal with *distributed* content. That term refers to DOM elements which may have been assigned to one component's `<slot>` element, and then further assigned a second (or third, etc.) time to another `<slot>` element, until they reach the final position in which they will appear.
+Your component can find many more applications if the component itself can be incorporated into other components. This raises the prospect that your component will need to deal with *assigned* content. That term refers to DOM elements which may have been assigned to one component's `<slot>` element, and then further assigned a second (or third, etc.) time to another `<slot>` element, until they reach the final position in which they will appear.
 
 # Example
 
