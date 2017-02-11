@@ -42,7 +42,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [Children Visible](Children-Visible) — If the component is visible and given an initial set of children, are those children visible without any attributes, methods, event handlers, or styles required?
 
-✓ [Content Distribution](Content-Distribution) — Can you place a `<slot>` element inside a component instance and have the component treat the distributed content as if it were directly inside the component?
+✓ [Content Assignment](Content-Assignment) — Can you place a `<slot>` element inside a component instance and have the component treat the assigned content as if it were directly inside the component?
 
 ✓ [Content Changes](Content-Changes) — Will the component respond to runtime changes in its content (including distributed content)?
 
