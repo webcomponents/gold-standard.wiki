@@ -1,6 +1,6 @@
 [Checklist](Home) &raquo; [Content](Home#Content)
 
-# ✓ Content Content Assignment
+# ✓ Content Assignment
 
 *Can you place a `<slot>` element inside a component instance and have the component treat the assigned content as if it were directly inside the component?*
 
