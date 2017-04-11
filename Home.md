@@ -184,3 +184,10 @@ be set unless absolutely necessary?
 ## Limitations
 
 Given the relatively new appearance of web components, there are a number of [Web Component Limitations](Web Component Limitations) that may prevent a component from acting as perfectly as a standard HTML element. One goal of the Gold Standard effort is to draw such limitations to the attention of browser vendors so that these might be addressed in future standards work.
+
+
+## Sponsors
+
+Oversight of the Gold Standard Checklist for Web Components is provided by [Component Kitchen](https://component.kitchen). Component Kitchen is a member of the [Elix](https://elix.org) project, which is dedicated to creating general-purpose web components that meet the Gold Standard.
+
+[![Elix logo](https://elix.org/static/images/elix.png)](https://elix.org)
