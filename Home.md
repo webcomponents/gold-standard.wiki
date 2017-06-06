@@ -134,7 +134,7 @@ be set unless absolutely necessary?
 
 ✓ [Vector Graphics](Vector-Graphics) — Where possible and appropriate, are the component’s graphics in a scalable vector form?
 
-✓ [Progress Feedback](Progress-Feedback) — For long operations, does the component provide appropriate feedback?
+✓ [Progress Feedback](Progress-Feedback) — For long operations, can the component provide appropriate feedback?
 
 
 
