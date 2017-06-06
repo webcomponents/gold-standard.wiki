@@ -2,6 +2,6 @@
 
 # ✓ Progress Feedback
 
-*For long operations, does the component provide appropriate feedback?*
+*For long operations, can the component provide appropriate feedback?*
 
-[This article is a stub, and is not yet complete.]
+A component that needs to perform long operations, such as network requests, should either incorporate some form of progress feedback (an animated spinner, for example), or allow the developer to provide such progress feedback.
