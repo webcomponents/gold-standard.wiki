@@ -118,7 +118,7 @@ be set unless absolutely necessary?
 
 ✓ [Exposed Events](Exposed-Events) — Does the component raise events for all key points in its use?
 
-✓ [Property Change Events](Property Change Events) — Does the component raise property change events when — and only when — properties change in response to internal component activity?
+✓ [Property Change Events](Property-Change-Events) — Does the component raise property change events when — and only when — properties change in response to internal component activity?
 
 ✓ [Documented API](Documented-API) — Does the component document its public API?
 
@@ -183,7 +183,7 @@ be set unless absolutely necessary?
 
 ## Limitations
 
-Given the relatively new appearance of web components, there are a number of [Web Component Limitations](Web Component Limitations) that may prevent a component from acting as perfectly as a standard HTML element. One goal of the Gold Standard effort is to draw such limitations to the attention of browser vendors so that these might be addressed in future standards work.
+Given the relatively new appearance of web components, there are a number of [Web Component Limitations](Web-Component-Limitations) that may prevent a component from acting as perfectly as a standard HTML element. One goal of the Gold Standard effort is to draw such limitations to the attention of browser vendors so that these might be addressed in future standards work.
 
 
 ## Sponsors
