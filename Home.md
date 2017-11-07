@@ -109,7 +109,7 @@ does it also provide the same information another way? [![Accessibility](https:/
 
 ✓ [Member Combinations](Member-Combinations) — Can you generally use all the component’s attributes, properties, and methods in any combination?
 
-✓ [Member Stability](Member Stability) — If you change a component property or contents, then immediately get that property or contents, do you generally get the same result back?
+✓ [Member Stability](Member-Stability) — If you change a component property or contents, then immediately get that property or contents, do you generally get the same result back?
 
 ✓ [Required Properties](Required-Properties) — Does the component avoid requiring properties to
 be set unless absolutely necessary?
