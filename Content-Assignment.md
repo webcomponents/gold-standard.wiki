@@ -10,7 +10,7 @@ Your component can find many more applications if the component itself can be in
 
 As a trivial example, suppose you have a component that can return the number of top-level children it's currently displaying. It has the following template:
 
-```
+```html
 <template>
   <slot></slot>
 </template>
@@ -18,7 +18,7 @@ As a trivial example, suppose you have a component that can return the number of
 
 and a definition like:
 
-```
+```js
 class CountChildren extends HTMLElement {
   get count() {
     return this.children.length;
@@ -28,7 +28,7 @@ class CountChildren extends HTMLElement {
 
 You envision this component of your being used directly in HTML like so:
 
-```
+```html
 <body>
   <count-children>
     <div>Child one</div>
@@ -42,7 +42,7 @@ When you get the `count` value of this particular `<count-children>` instance, i
 
 Now someone comes along who wants to develop a component that wraps your child-counting component. They use your component *inside their component* to count children. Their template looks like:
 
-```
+```html
 <template>
   <count-children id="counter">
     <slot></slot>
@@ -52,7 +52,7 @@ Now someone comes along who wants to develop a component that wraps your child-c
 
 Now they use it so:
 
-```
+```html
 <body>
   <wrapped-count-children>
     <div>Child one</div>
@@ -72,7 +72,7 @@ What's really wanted is a way to flatten all slots to obtain the complete set of
 
 The template for `count-children` can stay the same:
 
-```
+```html
 <template>
   <slot></slot>
 </template>
@@ -80,7 +80,7 @@ The template for `count-children` can stay the same:
 
 but to work as expected, the component definition asks the `slot` how many nodes have been assigned to it:
 
-```
+```js
 class CountChildren extends HTMLElement {
   get count() {
     const slot = this.shadowRoot.querySelector('slot');
@@ -92,7 +92,7 @@ class CountChildren extends HTMLElement {
 
 With this, let's look again at the sample use shown earlier:
 
-```
+```html
 <body>
   <wrapped-count-children>
     <div>Child one</div>
