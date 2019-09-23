@@ -124,6 +124,7 @@ be set unless absolutely necessary?
 
 ✓ [Documented API](Documented-API) — Does the component document its public API?
 
+✓ [Hide Internal Members](Hide-Internal-Members) — Does the component avoid exposing internal members in its public API?
 
 
 ## <a name="Performance"></a>Performance
