@@ -73,6 +73,8 @@ does it also provide the same information another way? [![Accessibility](https:/
 
 ✓ [Informational Animation](Informational-Animation) — Does the component’s default styling only use animation to communicate visually what is happening, rather than for purely artistic effects?
 
+✓ [Static Initial Render](Static-Initial-Render) — Does the component avoid initial animated transitions?
+
 ✓ [Default Font](Default-Font) — By default, does the component use the inherited font face, size, style, and weight?
 
 ✓ [Default Colors](Default-Colors) — By default, does the component make use of the inherited forecolor and backcolor?
