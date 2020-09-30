@@ -16,7 +16,7 @@ For example, you may imagine that your photo slideshow component will only ever 
     // Better
     const childrenToHandle = this.children;
 
-To allow for the presence of [Auxiliary Elements](Auxiliary%20Elements), you can query for all children, then filter out those that you don't want to handle. That is, rather than only handling a certain type of element, exclude those you can't handle.
+To allow for the presence of [Auxiliary Content](Auxiliary%20Content), you can query for all children, then filter out those that you don't want to handle. That is, rather than only handling a certain type of element, exclude those you can't handle.
 
 The same principle applies when writing a component that you expect to only be used inside a particular type of a parent. Other users of your component may find applications for it inside other types of parent elements. Consider what the component should do if found inside a plain parent element such as a `<div>`. For comparison, even a `<li>` found outside its normal `<ul>` or `<ol>` context will still render as a list item.
 
