@@ -10,11 +10,13 @@ It’s fine for a component to treat certain types of children specially (e.g., 
 
 For example, you may imagine that your photo slideshow component will only ever need to handle `<img>` child elements, but someone may want to use it show a slideshow of other types of elements, including custom elements that behave like `<img>` elements. Unless there is a compelling need to restrict the set of children to a specific type of element, you are probably best off handling child elements of all types.
 
-    // Limiting
-    const imagesToHandle = this.querySelectorAll('img');
+```js
+// Limiting
+const imagesToHandle = this.querySelectorAll('img');
 
-    // Better
-    const childrenToHandle = this.children;
+// Better
+const childrenToHandle = this.children;
+```
 
 To allow for the presence of [Auxiliary Content](Auxiliary%20Content), you can query for all children, then filter out those that you don't want to handle. That is, rather than only handling a certain type of element, exclude those you can't handle.
 
