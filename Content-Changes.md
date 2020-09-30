@@ -11,7 +11,7 @@ Many components perform processing of their children: to lay them out, extract d
 
 This component counts its children, but as written only supports #1 above:
 
-```
+```js
 class CountingElement extends HTMLElement {
 
   constructor() {
@@ -37,7 +37,7 @@ The `<slot>` element supports a `slotchange` event that is invoked whenever the
 nodes distributed to that slot change. By listening to this event, your
 component can handle not only initial content, but any changes to the content:
 
-```
+```js
 class CountingElement extends HTMLElement {
 
   constructor() {
