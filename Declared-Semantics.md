@@ -1,4 +1,4 @@
-[Checklist](Home) &raquo; [DOM Presence](Home#DOM Presence)
+[Checklist](Home) &raquo; [DOM Presence](Home#dom-presence)
 
 # ✓ Declared Semantics
 
