@@ -1,4 +1,4 @@
-[Checklist](Home) &raquo; [DOM Presence](Home#dom-presence)
+[Checklist](Home) &raquo; [Content](Home#Content)
 
 # ✓ Parent/Child Independence
 
