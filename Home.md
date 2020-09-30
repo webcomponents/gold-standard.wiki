@@ -20,8 +20,6 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [Plain Tag](Plain-Tag) — Can you instantiate the component with just a plain tag (`<my-element>`)?
 
-✓ [Parent/Child Independence](Parent-Child-Independence) — Can you use the component inside any type of parent element, or with any type of child elements?
-
 ✓ [Declared Semantics](Declared-Semantics) — Does the component expose its semantics by wrapping/extending a native element, or using ARIA roles, states, and properties? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
 
 ✓ [Meaningful Structure](Meaningful-Structure) — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? [![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)Accessibility](https://github.com/webcomponents/gold-standard/wiki#accessibility)
@@ -46,12 +44,11 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [Content Changes](Content-Changes) — Will the component respond to runtime changes in its content (including distributed content)?
 
-✓ [Child Independence](Child-Independence) — Can you use the component with a wide range of child element types?
+✓ [Parent/Child Independence](Parent-Child-Independence) — Can you use the component inside any type of parent element, or with any type of child elements?
 
 ✓ [Auxiliary Content](Auxiliary-Content) — Does the component permit the use of child elements that perform auxiliary functions?
 
 ✓ [Back-End Independence](Back-End-Independence) — Can the component retrieve its content from a variety of a back-end services?
-
 
 
 ## <a name="Interaction"></a>Interaction
