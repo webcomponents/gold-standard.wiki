@@ -21,9 +21,13 @@ If the dependency BarElement.js is coming from another package (e.g., an npm pac
 For performance reasons, a component may want to defer the loading of another component that it needs. In such cases, you can import the module for the other component with a dynamic import:
 
 ```js
-const { default: BarElement } = await import('./BarElement.js');
-const barElement = new BarElement();
-this.shadowRoot.appendChild(barElement);
+class MyElement extends HTMLElement {
+  async function loadBar() {
+    const { default: BarElement } = await import('./BarElement.js');
+    const barElement = new BarElement();
+    this.shadowRoot.appendChild(barElement);
+  }
+}
 ```
 
 ## Dependencies on images and other resources
